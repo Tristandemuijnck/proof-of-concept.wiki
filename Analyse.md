@@ -1,6 +1,6 @@
 # Analyse
 
-## 🗣️ Briefing
+## Briefing
 
 ### Vragen vooraf
 
