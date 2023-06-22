@@ -1,5 +1,3 @@
-# Analyse
-
 ## Briefing
 
 ### Vragen vooraf
