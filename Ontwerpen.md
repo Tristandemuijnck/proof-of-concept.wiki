@@ -143,3 +143,8 @@ Ten slotte heb ik een UI-Stack gemaakt van de aanwezigheidoverzichtspagina.
 
 🏁 Ideal state van het aanwezigheidsoverzicht met de mobile versie (links) & de desktop versie (rechts).
 </aside>
+
+## Redesign employee card
+Ik heb ervoor gekozen om een dropdown te maken van alle dubbel in/uitgeklokte medewerkers.
+
+<img height="400" src="https://github.com/Tristandemuijnck/proof-of-concept/assets/43402897/2cc24147-b581-4553-8ee7-98288fc28045">
